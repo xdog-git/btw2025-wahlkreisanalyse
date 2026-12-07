@@ -1,0 +1,6 @@
+# Python-Pakete für dieses Projekt (getestet mit Python 3.13.2)
+# Installation:  python3 -m venv .venv  und dann  .venv/bin/pip install -r requirements.txt
+pandas==3.1.2
+geopandas==1.2.1
+matplotlib==3.11.2
+statsmodels==0.15.0
