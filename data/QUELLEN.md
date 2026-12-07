@@ -24,6 +24,10 @@ Copyright-Vermerk (Wortlaut aus den Kopfzeilen der Dateien selbst):
 - Für die Ergebnisse 2025 wird `btw25_kerg2.csv` verwendet (flacher Aufbau mit einer Zeile je Gebiet, Partei und Stimme). Grund: nur eine Kopfzeile, Wahlkreise und Zweitstimmen lassen sich direkt herausfiltern.
 - `btw25_kerg.csv` bleibt unverändert in `data/raw` liegen, wird aber nicht ausgewertet.
 
+## Abgleich mit dem amtlichen Endergebnis
+
+Geprüft am 07.12.2026 gegen die Ergebnisseite der Bundeswahlleiterin für Deutschland (https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html, Stand „Endgültiges Ergebnis“). Verglichen wurden die Summen der 299 Wahlkreise aus `btw25_kerg2.csv` mit den Bundeswerten der Seite (Zweitstimmen): Wahlberechtigte, Wählende, ungültige und gültige Stimmen sowie alle 29 Parteien. Alle 33 Werte stimmen exakt überein, zum Beispiel 49.649.512 gültige Zweitstimmen.
+
 ## Hinweise der Quelle
 
 - Umrechnung 2021: Wo für 2021 keine passenden Briefwahlergebnisse vorlagen, hat die Bundeswahlleiterin das Briefwahlergebnis in Abstimmung mit den Landeswahlleitungen geschätzt (siehe Quellseite).
