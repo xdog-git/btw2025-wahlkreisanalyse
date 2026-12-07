@@ -19,6 +19,11 @@ Copyright-Vermerk (Wortlaut aus den Kopfzeilen der Dateien selbst):
 | `btw2025_strukturdaten.csv` | Strukturdaten der Wahlkreise 2025 | https://www.bundeswahlleiterin.de/bundestagswahlen/2025/strukturdaten.html | https://www.bundeswahlleiterin.de/dam/jcr/181f9e38-38db-4f64-991c-8141dfa0f2cb/btw2025_strukturdaten.csv | `8f833507b7cb6c903d112c4b843d956d3ce2283ad3de8e165e6de942cf289ceb` |
 | `btw25_geometrie_wahlkreise_shp.zip` | Wahlkreisgeometrie 2025, generalisiert, Shapefile, UTM32 | https://www.bundeswahlleiterin.de/bundestagswahlen/2025/wahlkreiseinteilung/downloads.html | https://www.bundeswahlleiterin.de/dam/jcr/aa735279-6f34-4222-b7e0-2d5192ee29c3/btw25_geometrie_wahlkreise_shp.zip | `92763f4e578d16ec01c7700270aebc6f683664dc7044b4712ccc39a4b914efee` |
 
+## Verwendete Dateien
+
+- Für die Ergebnisse 2025 wird `btw25_kerg2.csv` verwendet (flacher Aufbau mit einer Zeile je Gebiet, Partei und Stimme). Grund: nur eine Kopfzeile, Wahlkreise und Zweitstimmen lassen sich direkt herausfiltern.
+- `btw25_kerg.csv` bleibt unverändert in `data/raw` liegen, wird aber nicht ausgewertet.
+
 ## Hinweise der Quelle
 
 - Umrechnung 2021: Wo für 2021 keine passenden Briefwahlergebnisse vorlagen, hat die Bundeswahlleiterin das Briefwahlergebnis in Abstimmung mit den Landeswahlleitungen geschätzt (siehe Quellseite).
