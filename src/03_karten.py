@@ -219,7 +219,7 @@ def main():
     karte = geo.merge(tabelle, left_on="WKR_NR", right_on="wahlkreis_nr",
                       how="left", validate="one_to_one")
 
-    # Kontrolle aus der CLAUDE.md: 299 Flächen, keine fehlenden Werte.
+    # Kontrollwert: 299 Flächen, keine fehlenden Werte.
     # Erlaubte Lücken: GRÜNE 2021 im Saarland (keine Landesliste) und
     # BSW 2021 (nicht angetreten). Die BSW-Spalten für 2021 gibt es gar nicht.
     erlaubt = {"GRUENE_2021", "GRUENE_diff"}

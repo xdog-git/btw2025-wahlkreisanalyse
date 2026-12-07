@@ -6,7 +6,7 @@ Was dieses Skript macht:
   die wir für die Analyse brauchen.
 - Es behält nur die Zeilen der 299 Wahlkreise (Länder- und Bundessummen
   werden nur zur Kontrolle benutzt und dann weggelassen).
-- Es prüft die Kontrollwerte aus der CLAUDE.md, soweit sie schon beim
+- Es prüft die Kontrollwerte des Projekts, soweit sie schon beim
   Einlesen prüfbar sind, und bricht bei einer Abweichung mit einer
   Fehlermeldung ab.
 - Es speichert die eingelesenen Tabellen in data/processed.
