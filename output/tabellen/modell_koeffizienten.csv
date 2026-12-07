@@ -1,0 +1,12 @@
+Merkmal,Koeffizient,KI_unten,KI_oben,p_Wert,Koeffizient_ohne_geteilte,p_Wert_ohne_geteilte,VIF
+Intercept,-8.5963,-8.7326,-8.4601,0.0,-8.6706,0.0,
+Region Ost (statt West),-4.7261,-5.2315,-4.2208,0.0,-4.3194,0.0,2.7966
+Region Berlin (statt West),-2.1864,-2.6272,-1.7456,0.0,,,1.464
+SPD-Anteil 2021 (Kontrolle),-2.0471,-2.2812,-1.813,0.0,-1.8852,0.0,2.4502
+Anteil 60 Jahre und älter,-0.6149,-0.9004,-0.3293,0.0,-0.7498,0.0,5.3742
+Verfügbares Einkommen je EW,0.2062,0.0353,0.377,0.018,0.3864,0.0002,2.7517
+Arbeitslosenquote,0.067,-0.1974,0.3315,0.6193,0.022,0.8945,5.4473
+Schulabgänger mit Hochschulreife,0.2438,-0.0683,0.5558,0.1257,0.0017,0.9861,2.7351
+Beschäftigte Produzierendes Gewerbe,-0.3461,-0.4959,-0.1963,0.0,-0.386,0.0,2.4986
+Bevölkerungsdichte (log),0.8149,0.5071,1.1226,0.0,1.061,0.0,7.0029
+Ausländeranteil,-0.5871,-0.8654,-0.3088,0.0,-0.8037,0.0,5.7697
