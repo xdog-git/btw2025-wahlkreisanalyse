@@ -1,0 +1,10 @@
+# Persönliche Notizen (nicht öffentlich)
+NOTIZEN.md
+
+# Virtuelle Python-Umgebung und Python-Zwischendateien
+.venv/
+__pycache__/
+*.pyc
+
+# Systemdateien von macOS (Finder)
+.DS_Store
