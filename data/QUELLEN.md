@@ -3,7 +3,13 @@
 Alle Rohdaten stammen von der Bundeswahlleiterin und liegen unverändert in `data/raw`.
 Abgerufen am 07.12.2026, 17:12 Uhr. Die Prüfsumme (SHA-256) zeigt, dass eine Datei seit dem Download nicht verändert wurde.
 
-Copyright-Vermerk: noch offen, genauen Wortlaut aus dem Impressum bzw. den Nutzungsbedingungen der Bundeswahlleiterin übernehmen.
+Copyright-Vermerk (Wortlaut aus den Kopfzeilen der Dateien selbst):
+
+- `btw25_kerg.csv`, `btw25_kerg2.csv`: „(c) Die Bundeswahlleiterin, Wiesbaden 2025“
+- `btw2025_strukturdaten.csv`: „© Die Bundeswahlleiterin, Wiesbaden 2025“, zusätzlich „Quelle der Rohdaten der Spalten 35 bis 48: © Bundesagentur für Arbeit“
+- `btwkr25_umrechnung_btw21.csv`: „(c) Die Bundeswahlleiterin, Wiesbaden 2024“
+- Lizenz aller vier CSV-Dateien: „Datenlizenz Deutschland – Namensnennung – Version 2.0 (https://www.govdata.de/dl-de/by-2-0)“
+- `btw25_geometrie_wahlkreise_shp.zip`: enthält keinen eigenen Vermerk in den Dateien. Noch offen: Vermerk auf der Quellseite prüfen.
 
 | Datei | Inhalt | Quellseite | Direktlink | SHA-256 |
 |---|---|---|---|---|
