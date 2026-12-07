@@ -26,6 +26,11 @@ Datenlizenz Deutschland – Namensnennung – Version 2.0
 (https://www.govdata.de/dl-de/by-2-0). Quelle der Rohdaten der Strukturdaten
 in den Spalten 35 bis 48: © Bundesagentur für Arbeit.
 
+Wahlkreisgeometrie: © Die Bundeswahlleiterin, Statistisches Bundesamt,
+Wiesbaden 2024, Wahlkreiskarte für die Wahl zum 21. Deutschen Bundestag.
+Grundlage der Geoinformationen © Geobasis-DE / BKG 2024 (Datenlizenz
+Deutschland Namensnennung 2.0 - https://www.govdata.de/dl-de/by-2-0).
+
 ## Methode
 
 - Gemessen werden Anteile an den gültigen Zweitstimmen. Die Veränderung wird in

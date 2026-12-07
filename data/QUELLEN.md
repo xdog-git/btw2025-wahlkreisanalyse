@@ -9,7 +9,7 @@ Copyright-Vermerk (Wortlaut aus den Kopfzeilen der Dateien selbst):
 - `btw2025_strukturdaten.csv`: „© Die Bundeswahlleiterin, Wiesbaden 2025“, zusätzlich „Quelle der Rohdaten der Spalten 35 bis 48: © Bundesagentur für Arbeit“
 - `btwkr25_umrechnung_btw21.csv`: „(c) Die Bundeswahlleiterin, Wiesbaden 2024“
 - Lizenz aller vier CSV-Dateien: „Datenlizenz Deutschland – Namensnennung – Version 2.0 (https://www.govdata.de/dl-de/by-2-0)“
-- `btw25_geometrie_wahlkreise_shp.zip`: enthält keinen eigenen Vermerk in den Dateien. Noch offen: Vermerk auf der Quellseite prüfen.
+- `btw25_geometrie_wahlkreise_shp.zip`: enthält keinen eigenen Vermerk in den Dateien. Laut Quellseite (Fußnote 1, geprüft am 07.12.2026) lautet der Vermerk: „© Die Bundeswahlleiterin, Statistisches Bundesamt, Wiesbaden 2024, Wahlkreiskarte für die Wahl zum 21. Deutschen Bundestag. Grundlage der Geoinformationen © Geobasis-DE / BKG 2024 (Datenlizenz Deutschland Namensnennung 2.0 - https://www.govdata.de/dl-de/by-2-0)“. Die Quellseite verlangt diesen Vermerk bei jeder Weiterverwendung in digitaler oder gedruckter Form, also auch auf den Karten.
 
 | Datei | Inhalt | Quellseite | Direktlink | SHA-256 |
 |---|---|---|---|---|

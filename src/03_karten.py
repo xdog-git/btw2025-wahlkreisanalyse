@@ -43,7 +43,13 @@ BILDER = PROJEKT / "output" / "figures"
 
 QUELLE = ("Quelle: © Die Bundeswahlleiterin, Wiesbaden 2025, Datenlizenz Deutschland – "
           "Namensnennung – Version 2.0. Ergebnisse 2021 umgerechnet auf die Wahlkreise 2025.\n"
-          "Anteile an den gültigen Zweitstimmen. Geometrie: Wahlkreise 2025, generalisiert.")
+          "Anteile an den gültigen Zweitstimmen.\n"
+          "Geometrie (generalisiert): © Die Bundeswahlleiterin, Statistisches Bundesamt, "
+          "Wiesbaden 2024, Wahlkreiskarte für die Wahl zum 21. Deutschen Bundestag.\n"
+          "Grundlage der Geoinformationen © Geobasis-DE / BKG 2024 (Datenlizenz "
+          "Deutschland Namensnennung 2.0 - https://www.govdata.de/dl-de/by-2-0).")
+# Der Wortlaut des Geometrie-Vermerks ist von der Quellseite vorgegeben
+# (Fußnote 1, siehe data/QUELLEN.md) und muss auf jeder Karte stehen.
 
 # --- Farben -------------------------------------------------------------------
 TEXT = "#191919"
