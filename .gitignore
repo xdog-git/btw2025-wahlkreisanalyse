@@ -8,3 +8,8 @@ __pycache__/
 
 # Systemdateien von macOS (Finder)
 .DS_Store
+
+# Zwischenergebnisse: werden von src/01_laden.py jederzeit neu erzeugt
+# (die leere .gitkeep-Datei bleibt, damit der Ordner im Repository sichtbar ist)
+data/processed/*
+!data/processed/.gitkeep
